@@ -52,6 +52,7 @@
         font-size: 150%;
         margin: 0 15px;
         text-decoration: none;
+        transition: 0.2s;  
     }
 
     footer a:hover, header a:hover {
@@ -119,10 +120,11 @@
 
 
     a {
-        color: #EFF0E9;            
+        color: var(--couleurf);            
         margin: 0px 15px;    
         text-decoration: none;    
-        font-weight: bold;         
+        font-weight: bold;
+        transition: 0.2s;  
     }
 
     table a {
@@ -156,7 +158,7 @@
         left: 0px;  
         bottom: 0;                   
         width: 100%; 
-        min-height: 25px;             
+        min-height: 50px;             
         display: flex;             
         align-items: center;  
         justify-content: center;
