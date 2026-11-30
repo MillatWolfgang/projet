@@ -106,7 +106,14 @@
 
         /* Quand la case est cochée, on affiche les liens */
         #menu-toggle:checked ~ .liens {
-            display: flex;
+                    display: flex;
+                }
+                .burger::before {
+            content: "☰";      /* menu fermé */
+        }
+
+        #menu-toggle:checked ~ .burger::before {
+            content: "✕";      /* menu ouvert */
         }
     }
 
