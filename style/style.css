@@ -113,10 +113,11 @@
 
 
     a {
-        color: #EFF0E9;            
+        color: var(--couleurf);            
         margin: 0px 15px;    
         text-decoration: none;    
-        font-weight: bold;         
+        font-weight: bold;
+        transition: 0.2s;  
     }
 
     table a {
@@ -154,7 +155,6 @@
         display: flex;             
         align-items: center;  
         justify-content: center;
-        transition: 0.2s;  
     }
 
     .foramtion_tab {
