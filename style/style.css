@@ -17,6 +17,7 @@
         margin: 0;
         padding: 5px 50px;
         position: fixed;
+        z-index: 10;
         top: 0;
         left: 0;
         width: 100%;
@@ -35,7 +36,7 @@
         font-weight: 900;          
     }
     header img {
-        height: 180px;
+        height: 150px;
         display: block;  
     }
 
@@ -48,6 +49,7 @@
 
     nav a {
         color: var(--couleurf);
+        font-size: 150%;
         margin: 0 15px;
         text-decoration: none;
     }
@@ -55,6 +57,7 @@
     footer a:hover, header a:hover {
         color: var(--couleurs); 
         font-weight: 900;
+        font-size: 150%;
         transition: 0.2s;          
     }
 
@@ -74,11 +77,11 @@
 
         .burger {
             display: block;
-            font-size: 50px;
+            font-size: 500%;
         }
         .burger:hover {
             font-weight: 400;
-            font-size: 50px;
+            font-size: 500%;
             color: var(--couleurs);
         }
 
