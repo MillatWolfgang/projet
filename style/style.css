@@ -11,6 +11,10 @@
         background-color: var(--couleurf);
     }
 
+    .nl-badge {
+        background-color: none;
+    }
+
     header {
         background-color: var(--couleurp);
         color: var(--couleurf);
