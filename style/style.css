@@ -2,6 +2,7 @@
         --couleurf:#F1F1D3;
         --couleurc:#9FCDA8;
         --couleurp:#7DC2A5;
+        --couleurpt:#7dc2a5A0;
         --couleurs:#e1e184;
     }
     body{
@@ -92,7 +93,8 @@
                 top: 100%;
                 left: 0;
                 width: 100%;
-                background-color: var(--couleurp);
+                background-color: var(--couleurpt);
+                backdrop-filter: blur(50px);
                 flex-direction: column;
                 text-align: center;
             }
@@ -134,14 +136,14 @@
     main {
          text-align: left; 
          padding-bottom: 5px;
-      }
+    }
     
     iframe {
         position: fixed;
-        top: 190px;
+        top: 165px;
         left: 0;
         width: 100%;
-        height: calc(100vh - 240px);
+        height: calc(100vh - 210px);
         border: none;
         display: block;
     }
