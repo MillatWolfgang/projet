@@ -1,5 +1,6 @@
     :root{
         --couleurf:#F1F1D3;
+        /*--couleurf:#3f3f30;*/
         --couleurc:#9FCDA8;
         --couleurp:#7DC2A5;
         --couleurpt:#7dc2a5A0;
@@ -143,7 +144,7 @@
         top: 165px;
         left: 0;
         width: 100%;
-        height: calc(100vh - 210px);
+        height: calc(100vh - 220px);
         border: none;
         display: block;
     }
@@ -164,7 +165,7 @@
             width: 500px;
             color: var(--couleurf);
             background-color: var(--couleurp);
-            border-radius: 24px;
+            border-radius: 10%;
             padding: 20px;
             justify-content: center;
             align-items: center;

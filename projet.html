@@ -4,22 +4,65 @@
     <head>
         <meta charset="UTF-8">
         <link rel="stylesheet" href="style/style.css">
-        <title>Formatoin en ligne - MaFomration!</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <title>MILLAT Wolfgang</title>
     </head>
     <body>
-        <main>
-            <h1>Présentation :</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis amet beatae aut esse error saepe consequatur unde aspernatur doloremque, consectetur, nulla eligendi eius non necessitatibus illum possimus sapiente minus veritatis!  dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            
-            <br><br>
-            <h1>Solution proposer :</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis amet beatae aut esse error saepe consequatur unde aspernatur doloremque, consectetur, nulla eligendi eius non necessitatibus illum possimus sapiente minus veritatis!  dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <main class="liste-projets">
+            <article class="carte-projet">
+                <!-- 1. Colonne Gauche : Visuel + Titre -->
+                <div class="projet-visuel">
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="" alt="Aperçu du projet">
+                    </a>
+                    <div class="projet-infos-cles">
+                        <h2>Nom du Projet</h2>
+                        <p class="accroche">Phrase d'accroche (description légère)</p>
+                    </div>
+                </div>
 
-            <br><br>
-            <h1>Pourquoi nous ?</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis amet beatae aut esse error saepe consequatur unde aspernatur doloremque, consectetur, nulla eligendi eius non necessitatibus illum possimus sapiente minus veritatis!  dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <!-- 2. Colonne Centrale : Infos principales + Lien projet -->
+                <div class="projet-details">
+                    <div class="projet-centre-haut">
+                        <div class="bloc-texte">
+                            <h3>Descriptif</h3>
+                            <p>Texte explicatif du projet, son contexte et son fonctionnement.</p>
+                        </div>
 
+                        <div class="bloc-texte">
+                            <h3>Compétences & Technologies</h3>
+                            <ul class="liste-tags">
+                                <li>Compétence 1</li>
+                                <li>HTML / CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </div>
+                    </div>
 
+                    <div class="projet-liens">
+                        <a href="#" class="lien-principal" target="_blank" rel="noopener noreferrer">Lien voir le projet &gt;</a>
+                        <!-- Ce lien Annexe s'affiche uniquement sur mobile -->
+                        <a href="#" class="lien-annexe mobile-only" target="_blank" rel="noopener noreferrer">Annexe</a>
+                    </div>
+                </div>
+
+                <!-- 3. Colonne Droite : Compléments détaillés (Masquée sur téléphone) -->
+                <div class="projet-complement">
+                    <div class="bloc-texte">
+                        <h3>Descriptif</h3>
+                        <p>Exemple de paragraphe descriptif détaillé permettant de présenter les étapes de conception, les choix techniques et les résultats obtenus sur ce projet.</p>
+                    </div>
+
+                    <div class="bloc-texte">
+                        <h3>Annexe</h3>
+                        <p>Documentation complémentaire, cahier des charges, maquettes préparatoires ou ressources externes associées à la réalisation.</p>
+                        <a href="#" class="lien-annexe" target="_blank" rel="noopener noreferrer">Consulter l'annexe &gt;</a>
+                    </div>
+                </div>
+
+            </article>
         </main>
         <script src="scripte/script.js"></script>
     </body>
