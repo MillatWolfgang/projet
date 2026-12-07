@@ -12,11 +12,7 @@
 }
 
 .material-symbols-outlined {
-  font-variation-settings:
-  'FILL' 1,
-  'wght' 700,
-  'GRAD' 0,
-  'opsz' 24
+  font-variation-settings:'FILL' 1,'wght' 700,'GRAD' 0,'opsz' 75;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -135,11 +131,11 @@
 
             .burger {
                 display: block;
-                font-size: 500%;
+                font-size: 75px;
             }
             .burger:hover{
-                font-weight: 400;
-                font-size: 500%;
+                font-weight: 700;
+                font-size: 85px;
                 color: var(--couleurs);
             }
 
