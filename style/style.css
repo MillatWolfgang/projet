@@ -1,14 +1,52 @@
-    :root{
-        --couleurf:#F1F1D3;
-        /*--couleurf:#3f3f30;*/
-        --couleurc:#9FCDA8;
-        --couleurp:#7DC2A5;
-        --couleurpt:#7dc2a5A0;
-        --couleurs:#e1e184;
+:root {
+    /* pages de l'iframe : suivent le color-scheme de leur <iframe> */
+    color-scheme: light dark;
+    --couleurf: #f1f1c3;    /* Fond crème */
+    --couleurc: #9fbbcd;    /* Vert clair */
+    --couleurp: #7DC2A5;    /* Vert principal */
+    --couleurpt: #7dc2a5A0; /* Vert principal transparent */
+    --couleurs: #e06d53;    /* Surlignage Corail (remplace le violet) */
+}
+
+
+@media (prefers-color-scheme: dark) {
+    :root:not(:has(#theme-toggle)) {
+        --couleurf: #16211c;    /* Fond vert très sombre */
+        --couleurc: #3b5964;    /* Vert sombre (cartes / éléments secondaires) */
+        --couleurp: #4e856e;    /* Vert principal (inchangé, ressort très bien) */
+        --couleurpt: #7dc2a540; /* Vert principal transparent (opacité ajustée) */
+        --couleurs: #f08a73;    /* Surlignage Corail doux lumineux */
     }
+}
+
+
+:root:has(#theme-toggle), iframe{
+    color-scheme: light;
+}
+
+:root:has(#theme-toggle:checked), :root:has(#theme-toggle:checked) iframe {
+    color-scheme: dark;
+        --couleurf: #16211c;    /* Fond vert très sombre */
+        --couleurc: #3b5964;    /* Vert sombre (cartes / éléments secondaires) */
+        --couleurp: #4e856e;    /* Vert principal (inchangé, ressort très bien) */
+        --couleurpt: #7dc2a540; /* Vert principal transparent (opacité ajustée) */
+        --couleurs: #f08a73;    /* Surlignage Corail doux lumineux */
+}
+
+#theme-toggle { 
+    display: none;   
+}
+
+.theme-btn {
+    font-size: 200%;
+    position: absolute;
+    top: 20px;
+    right: 20px;    
+}
+
     body{
         font-family: "Rubik",Helvetica;
-        font-weight: 300;
+        font-weight: 500;
         color: var(--couleurp);
         background-color: var(--couleurf);
     }
@@ -69,7 +107,7 @@
             display: none;
         }
 
-        .burger {
+        .burger, .theme-btn {
             cursor: pointer;
             user-select: none;
         }
@@ -81,7 +119,7 @@
                 display: block;
                 font-size: 500%;
             }
-            .burger:hover {
+            .burger:hover{
                 font-weight: 400;
                 font-size: 500%;
                 color: var(--couleurs);
@@ -162,14 +200,14 @@
         }
         }
         .projet {
-            width: 500px;
+            /*width: 500px;
             color: var(--couleurf);
             background-color: var(--couleurp);
-            border-radius: 10%;
+            border-radius: 10%;*/
             padding: 20px;
             justify-content: center;
             align-items: center;
-            min-height: 500px;
+            /*min-height: 500px;*/
         }
         .group {
             display: flex;
@@ -189,6 +227,80 @@
         }
 
     /*/////*/
+
+    /* Projet */
+        #projet {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .previewprojet {
+            align-items: flex-start;
+        }
+        .previewprojet h1, .previewprojet p {
+            margin: 0;
+        }
+        article a {
+            color: var(--couleurp);            
+        }
+
+        article a:hover {
+            color: var(--couleurs);  
+        }
+        
+        .previewprojet img {
+            width: 250px;
+            border-radius: 25px;
+        }
+
+        .detailprojet {
+            padding-left: 10px;
+            align-items: flex-end;
+        }
+
+
+
+        article {
+            position: relative;
+            z-index: 2;                 /* la carte passe AU-DESSUS du panneau */
+            box-sizing: border-box;
+            display: flex;
+            width: 100%;
+            padding: 10px;
+            border-radius: 25px;
+            background-color: var(--couleurpt);
+            backdrop-filter: blur(50px);
+        }
+
+        .annexes {
+            position: absolute;
+            z-index: 1;
+            top: 0px;
+            bottom: 0px;
+            left: 0px;                 /* commence sous la carte */
+            width: 780px;               /* dépasse de ~300px à droite */
+            box-sizing: border-box;
+            padding: 15px 15px 15px 500px;  /* texte décalé après le bord de la carte */
+            color: var(--couleurp);
+            border-radius: 25px;
+            border: 5px dashed var(--couleurs);
+        }
+
+        .carte {
+            position: relative;
+            width: 500px;
+            margin: 20px;
+        }
+
+        @media (max-width: 1500px) {
+            .annexes {
+                display: none;
+            }
+        }
+
+    /*/////*/
+
 
     footer {
         background-color: var(--couleurp);
