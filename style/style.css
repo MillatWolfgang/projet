@@ -1,36 +1,54 @@
 :root {
     /* pages de l'iframe : suivent le color-scheme de leur <iframe> */
     color-scheme: light dark;
+    .theme-btn .material-symbols-outlined::before {
+        content: "dark_mode";
+    }
     --couleurf: #f1f1c3;    /* Fond crème */
     --couleurc: #9fbbcd;    /* Vert clair */
     --couleurp: #7DC2A5;    /* Vert principal */
     --couleurpt: #7dc2a5A0; /* Vert principal transparent */
-    --couleurs: #e06d53;    /* Surlignage Corail (remplace le violet) */
+    --couleurs: #4544DD;    /* Surlignage Corail (remplace le violet) */
 }
 
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 700,
+  'GRAD' 0,
+  'opsz' 24
+}
 
 @media (prefers-color-scheme: dark) {
     :root:not(:has(#theme-toggle)) {
+        .theme-btn .material-symbols-outlined::before {
+            content: "brightness_empty";
+    }
         --couleurf: #16211c;    /* Fond vert très sombre */
         --couleurc: #3b5964;    /* Vert sombre (cartes / éléments secondaires) */
         --couleurp: #4e856e;    /* Vert principal (inchangé, ressort très bien) */
         --couleurpt: #7dc2a540; /* Vert principal transparent (opacité ajustée) */
-        --couleurs: #f08a73;    /* Surlignage Corail doux lumineux */
+        --couleurs: #1f1f99;    /* Surlignage Corail doux lumineux */
     }
 }
 
-
 :root:has(#theme-toggle), iframe{
     color-scheme: light;
+    .theme-btn .material-symbols-outlined::before {
+        content: "dark_mode";
+    }
 }
 
 :root:has(#theme-toggle:checked), :root:has(#theme-toggle:checked) iframe {
     color-scheme: dark;
+    .theme-btn .material-symbols-outlined::before {
+        content: "brightness_empty";
+    }
         --couleurf: #16211c;    /* Fond vert très sombre */
         --couleurc: #3b5964;    /* Vert sombre (cartes / éléments secondaires) */
         --couleurp: #4e856e;    /* Vert principal (inchangé, ressort très bien) */
         --couleurpt: #7dc2a540; /* Vert principal transparent (opacité ajustée) */
-        --couleurs: #f08a73;    /* Surlignage Corail doux lumineux */
+        --couleurs: #1f1f99;    /* Surlignage Corail doux lumineux */
 }
 
 #theme-toggle { 
@@ -149,12 +167,12 @@
             #menu-toggle:checked ~ .liens {
                         display: flex;
                     }
-                    .burger::before {
-                content: "☰";      /* menu fermé */
-            }
+                    .burger .material-symbols-outlined::before {
+                        content: "menu_open";      /* menu fermé */
+                    }
 
-            #menu-toggle:checked ~ .burger::before {
-                content: "✕";      /* menu ouvert */
+            #menu-toggle:checked ~ .burger .material-symbols-outlined::before {
+                content: "close";      /* menu ouvert */
             }
         }
     /*/////*/
@@ -200,11 +218,11 @@
         }
         }
         .projet {
-            /*width: 500px;
-            color: var(--couleurf);
+            width: 500px;/*
+            color: var(--couleurf); 
             background-color: var(--couleurp);
-            border-radius: 10%;*/
-            padding: 20px;
+            border-radius: 10%;
+            padding: 20px;*/
             justify-content: center;
             align-items: center;
             /*min-height: 500px;*/
@@ -212,7 +230,7 @@
         .group {
             display: flex;
             gap: 20px;
-            padding-right: 20px;
+            padding-right: 10px;
             will-change: transform;
             animation: scrolling 50s linear infinite;
         }
@@ -246,7 +264,8 @@
         }
 
         article a:hover {
-            color: var(--couleurs);  
+            background-color: var(--couleurs);
+            transition: 0.5s;
         }
         
         .previewprojet img {
