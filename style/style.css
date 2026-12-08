@@ -190,6 +190,9 @@
          text-align: left; 
          padding-bottom: 5px;
     }
+    main h1, main h2, main a {
+        margin-left: 20%;
+    }
     
     iframe {
         position: fixed;
@@ -208,36 +211,31 @@
             max-width: 100%;
             overflow: hidden;
             display: flex;
-        > * { flex: 0 0 100%;}
-        &:hover .group {
-            animation-play-state: paused;
-        }
+            &:hover .group {
+                animation-play-state: paused;
+            }
         }
         .projet {
-            width: 500px;/*
-            color: var(--couleurf); 
-            background-color: var(--couleurp);
-            border-radius: 10%;
-            padding: 20px;*/
+            width: auto;
             justify-content: center;
             align-items: center;
-            /*min-height: 500px;*/
+            min-width: 550px;
         }
         .group {
             display: flex;
             gap: 20px;
-            padding-right: 10px;
+            padding-right: 20px;
             will-change: transform;
             animation: scrolling 50s linear infinite;
         }
 
         @keyframes scrolling {
-        0% {
-            transform: translateX(0);
-        }
-        100% {
-            transform: translateX(-100%);
-        }
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-100%);
+            }   
         }
 
     /*/////*/
@@ -296,7 +294,7 @@
             left: 0px;                 /* commence sous la carte */
             width: 780px;               /* dépasse de ~300px à droite */
             box-sizing: border-box;
-            padding: 15px 15px 15px 500px;  /* texte décalé après le bord de la carte */
+            padding: 15px 15px 15px 575px;  /* texte décalé après le bord de la carte */
             color: var(--couleurp);
             border-radius: 25px;
             border: 5px dashed var(--couleurs);
@@ -304,7 +302,7 @@
 
         .carte {
             position: relative;
-            width: 500px;
+            width: auto;
             margin: 20px;
         }
 
@@ -316,6 +314,15 @@
 
     /*/////*/
 
+    .description {
+        margin: 0 auto;
+        width: 50%;
+        flex-direction: column;
+    }
+    .description a {
+        margin-left: 0;
+        align-self: flex-end;
+    }
 
     footer {
         background-color: var(--couleurp);
